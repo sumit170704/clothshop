@@ -1,0 +1,105 @@
+ClothShop/
+│
+├── src/
+│   ├── conf/
+│   │   └── MANIFEST.MF
+│   │
+│   └── java/
+│       └── com/
+│           └── clothshop/
+│               ├── dao/
+│               │   ├── CartDAO.java
+│               │   ├── DBConnection.java
+│               │   ├── OrderDAO.java
+│               │   ├── ProductDAO.java
+│               │   ├── UserDAO.java
+│               │   └── WishlistDAO.java
+│               │
+│               ├── model/
+│               │   ├── CartItem.java
+│               │   ├── Order.java
+│               │   ├── OrderItem.java
+│               │   ├── Product.java
+│               │   ├── User.java
+│               │   └── WishlistItem.java
+│               │
+│               └── servlet/
+│                   ├── AddToCartServlet.java
+│                   ├── AddToWishlistServlet.java
+│                   ├── CancelOrderServlet.java
+│                   ├── ChangePasswordServlet.java
+│                   ├── CreateRazorpayOrderServlet.java
+│                   ├── ForgotPasswordServlet.java
+│                   ├── LoginServlet.java
+│                   ├── LogoutServlet.java
+│                   ├── PlaceOrderServlet.java
+│                   ├── RegisterServlet.java
+│                   ├── RemoveFromCartServlet.java
+│                   ├── RemoveFromWishlistServlet.java
+│                   ├── UpdateCartServlet.java
+│                   ├── UpdateProfileServlet.java
+│                   │
+│                   └── admin/
+│                       ├── AddProductServlet.java
+│                       ├── AdminChangePasswordServlet.java
+│                       ├── AdminLoginServlet.java
+│                       ├── AdminLogoutServlet.java
+│                       ├── DeleteProductServlet.java
+│                       ├── EditProductServlet.java
+│                       └── UpdateOrderStatusServlet.java
+│
+├── web/
+│   ├── admin/
+│   │   ├── admin-dashboard.jsp
+│   │   ├── admin-login.jsp
+│   │   ├── add-product.jsp
+│   │   ├── edit-product.jsp
+│   │   ├── manage-products.jsp
+│   │   ├── manage-orders.jsp
+│   │   ├── manage-users.jsp
+│   │   └── order-details.jsp
+│   │
+│   ├── css/
+│   │   └── style.css
+│   │
+│   ├── js/
+│   │   └── script.js
+│   │
+│   ├── images/
+│   │   └── (Product Images)
+│   │
+│   ├── includes/
+│   │   └── navbar.jsp
+│   │
+│   ├── META-INF/
+│   │   └── context.xml
+│   │
+│   ├── WEB-INF/
+│   │   ├── lib/
+│   │   │   └── mysql-connector-j-8.0.31.jar
+│   │   └── web.xml
+│   │
+│   ├── index.jsp
+│   ├── login.jsp
+│   ├── register.jsp
+│   ├── products.jsp
+│   ├── product-detail.jsp
+│   ├── cart.jsp
+│   ├── checkout.jsp
+│   ├── wishlist.jsp
+│   ├── profile.jsp
+│   ├── order-summary.jsp
+│   ├── forgot-password.jsp
+│   ├── error.jsp
+│   └── index.html
+│
+├── nbproject/
+│   ├── project.properties
+│   ├── project.xml
+│   └── build-impl.xml
+│
+├── test/
+│
+├── build.xml
+├── clothshop_db2.sql
+└── README.md
